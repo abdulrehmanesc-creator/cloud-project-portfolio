@@ -90,19 +90,19 @@ Implemented version control and continuous code backup by integrating the projec
 ## 📸 Screenshots
 
 ### Flask Job Board
-![Flask Job Board](images/flask-job-board-homepage.png)
+![Flask Job Board](flask-job-board-homepage.png.png)
 
 ### AWS EC2 Instance
-![AWS EC2 Instance](images/ec2-instance-dashboard.png)
+![AWS EC2 Instance](ec2-instance-dashboard.png.png)
 
 ### AWS Security Group
-![AWS Security Group](images/ec2-security-group.png)
+![AWS Security Group](ec2-security-group.png.png)
 
 ### Linux Server Terminal
-![Linux Server Terminal](images/linux-server-terminal.png)
+![Linux Server Terminal](linux-server-terminal.png.png)
 
 ### GitHub Repository
-![GitHub Repository](images/github-repository.png)
+![GitHub Repository](github-repository.png.png)
 
 ---
 
